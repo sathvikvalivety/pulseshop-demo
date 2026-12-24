@@ -1,0 +1,26 @@
+{
+  "name": "pulseshop-demo",
+  "version": "0.9.1",
+  "private": true,
+  "description": "Authorized Security Demo Storefront — Synthetic Data Only (Vercel-ready Next.js Pages Router target for SecureForge)",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000"
+  },
+  "dependencies": {
+    "jsonwebtoken": "^9.0.2",
+    "lodash": "4.17.15",
+    "next": "14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.7",
+    "@types/lodash": "^4.17.13",
+    "@types/node": "^20.17.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.7.2"
+  }
+}
