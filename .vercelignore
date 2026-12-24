@@ -1,0 +1,3 @@
+# Exclude static security-scan fixtures from Vercel builds and auto-detection.
+# They remain in Git and in /workspace/pulseshop for local SecureForge scans.
+scan-fixtures/
